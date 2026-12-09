@@ -1,1 +1,10 @@
 Time Complexity -> time taken to run the code 
+    rate of increase in time with respect of input size 
+
+
+Big O Notation
+
+
+-> Always calculate the time complexity in terms of worst case.
+-> Avoid the constant the values 
+-> Avoid Lower Bound
