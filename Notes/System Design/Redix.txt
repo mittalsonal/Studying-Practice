@@ -19,3 +19,29 @@ What is Redis used for?
     Real-time systems -> Supports Pub/Sub messaging and event distribution.
     Temporary data -> Stores OTPs, short-lived tokens, and temporary processing states.
 
+
+
+
+--------------------***************************----------------------
+
+Redis caches frequently access data in memory
+        so, what this cashing layer does is that it caches or stores frequently access data in memory
+        memory access is nanosecond and database access is milisecond
+        so thats way we are delivering everything in nanosecond the request become extremely fast 
+
+
+redis stores everything in memory in rich data structure format like string, hashes, sorted sets, lists 
+
+
+
+CACHING STRATEGIES 
+
+1 -->>> WRITE THROUGH 
+
+every write goes through the database and a cache simoultaneously. so the cache alawys be in sync 
+but the issue is 
+    we are paying a right cost even for the data that may not be read again
+
+2 -->>> WRITE BACK
+
+this means that we have to write cache first , not to the database immediately. then cache asynchronoly flow that data to the database in the background

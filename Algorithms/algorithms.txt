@@ -1,0 +1,1 @@
+Algorithm is basically the step by step procedure for solving a computational problem. 
