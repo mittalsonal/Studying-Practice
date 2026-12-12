@@ -1,0 +1,13 @@
+What matters when training LLMs
+-> Architecture 
+-> Training algorithm/Loss
+-> Data
+-> Evaluation
+-> Systems 
+
+-->> LLMs are based on transformes 
+
+
+Language Modelling ->>>> probability distribution over the sequence of tokens/words p(x1,....xn)
+x1 is the first word of the sentence and xn is the last word of the sentence 
+
